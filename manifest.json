@@ -1,0 +1,32 @@
+{
+  "name": "مُعَلِّمُ الدَّعْوَةِ — جماعتی عربی بول چال کوچ",
+  "short_name": "معلم الدعوة",
+  "description": "تبلیغی جماعت کے احباب کے لیے اردو رہنمائی کے ساتھ عربی بول چال، آواز اور غلطی کی اصلاح کی مکمل آف لائن ایپ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ur",
+  "theme_color": "#0f6e56",
+  "background_color": "#f6f5f0",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
